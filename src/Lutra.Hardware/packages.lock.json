@@ -4,14 +4,18 @@
     "net10.0-windows7.0": {
       "LibreHardwareMonitorLib": {
         "type": "Direct",
-        "requested": "[0.9.7-pre785, )",
-        "resolved": "0.9.7-pre785",
-        "contentHash": "7b2623IyR00sbOgPqE8iSFNm/fq5zRMGXO1v1ACHqr0KuNSx+6HFpJC+nW/4GfpGX35wghId8Ayqkn/iMgYimQ==",
+        "requested": "[0.9.7-pre794, )",
+        "resolved": "0.9.7-pre794",
+        "contentHash": "l1T6GFFeRW9/kDX1Y2HcMhicKKE1xVkV3PsiWK+UHTIKX3jFDAhnlxINimMA/Tvp9YnBzV8AvCUuBUWjmLyJlA==",
         "dependencies": {
-          "DiskInfoToolkit": "2.2.2",
+          "BlackSharp.Core": "1.3.3",
+          "BlackSharp.Driver": "1.0.0",
+          "BlackSharp.Hardware.Abstractions": "1.0.0",
+          "BlackSharp.Hardware.Localization": "1.0.0",
+          "BlackSharp.Hardware.Memory": "1.0.0",
+          "BlackSharp.Hardware.Storage": "1.0.0",
           "HidSharp": "2.6.4",
           "Mono.Posix.NETStandard": "1.0.0",
-          "RAMSPDToolkit-NDD": "1.6.4",
           "System.IO.FileSystem.AccessControl": "5.0.0",
           "System.IO.Ports": "11.0.0",
           "System.Management": "11.0.0",
@@ -20,15 +24,65 @@
       },
       "BlackSharp.Core": {
         "type": "Transitive",
-        "resolved": "1.2.5",
-        "contentHash": "XONW0tG2Z1tB8YQ1d4/8362wGDwVo56qJgpCYUL/g0ybj5yW0hi34Uhiux9PoOGFlbEDVXD6DX//1crHLAVbfQ=="
+        "resolved": "1.3.3",
+        "contentHash": "H3GFCryo6zLQPpO/VzjrJ7mSWFNtw0I5krgjtD7a1P1W53gfnWRcQTBXSM4ls5JkOHzaga9M0CVqRZWSvkD0HQ=="
       },
-      "DiskInfoToolkit": {
+      "BlackSharp.Driver": {
         "type": "Transitive",
-        "resolved": "2.2.2",
-        "contentHash": "lWp9PPrC3c9Laj500DudPui9OSmzVfRnd5CL7FJ5vxYH4W7IivX1i+IgSsg7N6A1Hk5HvrZida0HLzz9QxHRgQ==",
+        "resolved": "1.0.0",
+        "contentHash": "gR+CYE3UU04FmaO13hQxqlZa3343AxLarxes3pmLeDm4KTHwhKBSuFvceI3hszTBB4Tfc2XZH6YNaIs3m0pWrg==",
         "dependencies": {
-          "BlackSharp.Core": "1.2.5"
+          "BlackSharp.Core": "1.3.3"
+        }
+      },
+      "BlackSharp.Hardware.Abstractions": {
+        "type": "Transitive",
+        "resolved": "1.0.0",
+        "contentHash": "w7cf2JtfT/KKFJOhzRWzfGzxZR8oa+UIu1ceW6315AA1vQsAY+024waoBdCFVLUOYTh1X7cGpgJKxorFq4iXzw==",
+        "dependencies": {
+          "BlackSharp.Core": "1.3.3"
+        }
+      },
+      "BlackSharp.Hardware.Chipset": {
+        "type": "Transitive",
+        "resolved": "1.0.0",
+        "contentHash": "s1zspVZd+kgPwM08jfMiCevOtnfnb6mwNErjH9qVs7DqWozq4jUnX5JCSWtoYLi8VUsSQYwQvS3Dgi/y8N2YiQ==",
+        "dependencies": {
+          "BlackSharp.Core": "1.3.3",
+          "BlackSharp.Driver": "1.0.0",
+          "BlackSharp.Hardware.Abstractions": "1.0.0",
+          "BlackSharp.Hardware.Localization": "1.0.0"
+        }
+      },
+      "BlackSharp.Hardware.Localization": {
+        "type": "Transitive",
+        "resolved": "1.0.0",
+        "contentHash": "rmm61UE09XGvhZ2ObYps40MUVoiX2K0ALJ4uTyTIjBz37qbMDdjDHEYou5DUqlUvrOCOb8SZeB7p0hcPn8D4qw==",
+        "dependencies": {
+          "BlackSharp.Core": "1.3.3"
+        }
+      },
+      "BlackSharp.Hardware.Memory": {
+        "type": "Transitive",
+        "resolved": "1.0.0",
+        "contentHash": "Mo8O2KqLIyxOqnA5DaTT35xBkNF2+XXAj7r1Q6c5wReHeSZeDFjpQE1hgtJ/+V92Ils733jN+bd9bQ3ADXrPNw==",
+        "dependencies": {
+          "BlackSharp.Core": "1.3.3",
+          "BlackSharp.Driver": "1.0.0",
+          "BlackSharp.Hardware.Abstractions": "1.0.0",
+          "BlackSharp.Hardware.Chipset": "1.0.0",
+          "BlackSharp.Hardware.Localization": "1.0.0"
+        }
+      },
+      "BlackSharp.Hardware.Storage": {
+        "type": "Transitive",
+        "resolved": "1.0.0",
+        "contentHash": "/43Bv0W+GH6WvypnL5kA/6lUR1ieLZLRELrSRqVC89bwWSZsclGuKLhgIEDT+egf0DIh4Ucxczt4LJAG6X8QGg==",
+        "dependencies": {
+          "BlackSharp.Core": "1.3.3",
+          "BlackSharp.Driver": "1.0.0",
+          "BlackSharp.Hardware.Abstractions": "1.0.0",
+          "BlackSharp.Hardware.Localization": "1.0.0"
         }
       },
       "HidSharp": {
@@ -40,15 +94,6 @@
         "type": "Transitive",
         "resolved": "1.0.0",
         "contentHash": "vSN/L1uaVwKsiLa95bYu2SGkF0iY3xMblTfxc8alSziPuVfJpj3geVqHGAA75J7cZkMuKpFVikz82Lo6y6LLdA=="
-      },
-      "RAMSPDToolkit-NDD": {
-        "type": "Transitive",
-        "resolved": "1.6.4",
-        "contentHash": "VihWam0YgqzJMUs6u0sPplhfVRGHP+Xsx6FdX77ZVzLuRSRkdv/RH9D5LF+yfxJ+d4+LpoOpjaRQ/+qK6ktRyw==",
-        "dependencies": {
-          "BlackSharp.Core": "1.2.5",
-          "System.Management": "10.0.13"
-        }
       },
       "runtime.android-arm.runtime.native.System.IO.Ports": {
         "type": "Transitive",
@@ -191,14 +236,18 @@
     "net10.0-windows7.0/win-x64": {
       "LibreHardwareMonitorLib": {
         "type": "Direct",
-        "requested": "[0.9.7-pre785, )",
-        "resolved": "0.9.7-pre785",
-        "contentHash": "7b2623IyR00sbOgPqE8iSFNm/fq5zRMGXO1v1ACHqr0KuNSx+6HFpJC+nW/4GfpGX35wghId8Ayqkn/iMgYimQ==",
+        "requested": "[0.9.7-pre794, )",
+        "resolved": "0.9.7-pre794",
+        "contentHash": "l1T6GFFeRW9/kDX1Y2HcMhicKKE1xVkV3PsiWK+UHTIKX3jFDAhnlxINimMA/Tvp9YnBzV8AvCUuBUWjmLyJlA==",
         "dependencies": {
-          "DiskInfoToolkit": "2.2.2",
+          "BlackSharp.Core": "1.3.3",
+          "BlackSharp.Driver": "1.0.0",
+          "BlackSharp.Hardware.Abstractions": "1.0.0",
+          "BlackSharp.Hardware.Localization": "1.0.0",
+          "BlackSharp.Hardware.Memory": "1.0.0",
+          "BlackSharp.Hardware.Storage": "1.0.0",
           "HidSharp": "2.6.4",
           "Mono.Posix.NETStandard": "1.0.0",
-          "RAMSPDToolkit-NDD": "1.6.4",
           "System.IO.FileSystem.AccessControl": "5.0.0",
           "System.IO.Ports": "11.0.0",
           "System.Management": "11.0.0",
